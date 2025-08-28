@@ -1,4 +1,4 @@
-# File Sharing Application
+# FileAxis
 
 A modern, full-stack file sharing application built with **React**, **Express**, and **MongoDB**. Instantly upload files and share secure download links with anyone.
 
